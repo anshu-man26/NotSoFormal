@@ -1,0 +1,121 @@
+.container {
+    padding: 120px 20px;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+}
+
+.marqueeWrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 60px 0;
+    background: rgba(255, 255, 255, 0.05);
+    margin-top: 40px;
+}
+
+.track {
+    display: flex;
+    gap: 80px;
+    width: max-content;
+    animation: scrollLeftToRight 30s linear infinite;
+}
+
+.brandItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    opacity: 0.6;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.brandItem:hover {
+    opacity: 1;
+}
+
+.imageWrapper {
+    width: 150px;
+    height: 80px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #000;
+    /* Placeholder bg */
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.brandImage {
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.brandItem:hover .brandImage {
+    filter: grayscale(0%);
+}
+
+.brandName {
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--foreground);
+    letter-spacing: 1px;
+}
+
+@keyframes scrollLeftToRight {
+    0% {
+        transform: translateX(-50%);
+    }
+
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+.cta {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.ctaText {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+.contactBtn {
+    padding: 15px 40px;
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.contactBtn:hover {
+    background: var(--accent);
+    color: var(--background);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}

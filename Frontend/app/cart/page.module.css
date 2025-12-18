@@ -1,0 +1,163 @@
+.emptyCart {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.emptyCart h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.shopBtn {
+    padding: 15px 30px;
+    background: var(--foreground);
+    color: var(--background);
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.container {
+    padding: 120px 40px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+}
+
+.title {
+    font-size: 3rem;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-weight: 800;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+}
+
+.items {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #1e1e1e;
+    padding: 20px;
+    position: relative;
+    border-radius: 5px;
+}
+
+.imageWrapper {
+    background: #222;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.image {
+    object-fit: cover;
+}
+
+.details {
+    flex: 1;
+}
+
+.details h3 {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.meta {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 1.1rem;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.removeBtn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: transparent;
+    border: none;
+    color: var(--foreground);
+    font-size: 1.5rem;
+    opacity: 0.5;
+    transition: opacity 0.2s;
+}
+
+.removeBtn:hover {
+    opacity: 1;
+    color: #ff4444;
+}
+
+.summary {
+    background: #1e1e1e;
+    padding: 30px;
+    height: fit-content;
+    border-radius: 5px;
+}
+
+.summary h2 {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin: 20px 0;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: var(--accent);
+}
+
+.checkoutBtnBlock {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: var(--accent);
+    color: var(--background);
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}

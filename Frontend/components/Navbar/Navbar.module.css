@@ -1,0 +1,141 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    transition: background-color 0.3s ease, padding 0.3s ease;
+    z-index: 1000;
+}
+
+.scrolled {
+    background-color: rgba(18, 18, 18, 0.95);
+    padding: 15px 40px;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--foreground);
+    z-index: 1001;
+    /* Above mobile menu */
+    position: relative;
+}
+
+.navLinks {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.navLinks li a {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--foreground);
+    opacity: 0.8;
+    transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.navLinks li a:hover {
+    opacity: 1;
+    color: var(--accent);
+}
+
+.cartLink {
+    position: relative;
+    font-weight: bold;
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -15px;
+    background: var(--accent);
+    color: var(--background);
+    font-size: 0.7rem;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    min-width: 18px;
+    text-align: center;
+}
+
+/* Mobile Menu Styles */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 1001;
+    background: transparent;
+    border: none;
+}
+
+.hamburger span {
+    width: 30px;
+    height: 2px;
+    background-color: var(--foreground);
+    transition: all 0.3s ease;
+}
+
+/* Hamburger animation state */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -6px);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .logo a {
+        font-size: 1.2rem;
+    }
+
+    .hamburger {
+        display: flex !important;
+        position: relative;
+        z-index: 2000;
+    }
+
+    .navLinks {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--background);
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: right 0.4s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+        gap: 40px;
+        z-index: 1000;
+    }
+
+    .navLinks.open {
+        right: 0;
+    }
+
+    .navLinks li a {
+        font-size: 1.5rem;
+    }
+}

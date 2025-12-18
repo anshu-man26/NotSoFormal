@@ -1,0 +1,144 @@
+.container {
+    padding: 120px 40px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    min-height: 100vh;
+}
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mainImageWrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4/5;
+    background: #222;
+    overflow: hidden;
+}
+
+.mainImage {
+    object-fit: cover;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 15px;
+}
+
+.thumbnail {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.activeThumb {
+    border-color: var(--accent);
+}
+
+.thumbImg {
+    object-fit: cover;
+    display: block;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    line-height: 1;
+}
+
+.price {
+    font-size: 2rem;
+    color: var(--accent);
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+.options {
+    margin-bottom: 40px;
+}
+
+.options span {
+    display: block;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.sizes {
+    display: flex;
+    gap: 15px;
+}
+
+.sizeBtn {
+    width: 50px;
+    height: 50px;
+    border: 1px solid var(--foreground);
+    background: transparent;
+    color: var(--foreground);
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.selectedSize {
+    background: var(--foreground);
+    color: var(--background);
+    border-color: var(--foreground);
+}
+
+.addToCartBtn {
+    width: 100%;
+    padding: 20px;
+    background: var(--accent);
+    color: var(--background);
+    font-weight: 800;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    border: none;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.addToCartBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 100px 20px 40px;
+        gap: 40px;
+    }
+
+    .title {
+        font-size: 2.5rem;
+    }
+}
